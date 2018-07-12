@@ -1,1 +1,4 @@
-Welcome to the love-clova wiki!
+# ご了承
+
+割と自分用なので、エラー処理とか雑なところがあったら教えてください。
+AWS Lambdaを利用する前提です。
